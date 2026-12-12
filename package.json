@@ -1,0 +1,80 @@
+{
+  "name": "republique-des-patates-launcher",
+  "version": "1.0.0",
+  "description": "Launcher Minecraft officiel et crack pour la République des Patates",
+  "main": "electron/main.cjs",
+  "author": "République des Patates",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "build:renderer": "vite build",
+    "build:exe": "vite build && electron-builder --win",
+    "build:dir": "vite build && electron-builder --win --dir"
+  },
+  "build": {
+    "appId": "fr.republiquedespatates.launcher",
+    "productName": "République des Patates",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "launcher-data.json",
+      "package.json"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "artifactName": "RepubliqueDesPatates-Setup-${version}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "République des Patates"
+    },
+    "portable": {
+      "artifactName": "RepubliqueDesPatates-Portable-${version}.${ext}"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "funtubedu42",
+      "repo": "republiquedespatates"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9",
+    "lucide-react": "^0.468.0",
+    "minecraft-launcher-core": "^3.18.2",
+    "minecraft-server-util": "^5.4.4",
+    "msmc": "^5.0.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "skinview3d": "^3.4.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.6",
+    "wait-on": "^8.0.1"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "github": {
+    "owner": "funtubedu42",
+    "repo": "republiquedespatates",
+    "branch": "main",
+    "dataPath": "launcher-data.json"
+  },
+  "servers": [
+    {
+      "id": "patates-survie",
+      "name": "Survie des Patates",
+      "subtitle": "Serveur principal — Plugins & Économie",
+      "ip": "play.republiquedespatates.fr",
+      "port": 25565,
+      "mcVersion": "1.21.4",
+      "loader": "vanilla",
+      "loaderLabel": "PAPER / VANILLA",
+      "loaderVersion": "",
+      "eventTitle": "Raid du Nether samedi",
+      "eventDate": "2026-12-19T20:00:00",
+      "bannerUrl": ""
+    },
+    {
+      "id": "patates-modde",
+      "name": "Patates Moddé",
+      "subtitle": "Aventure & Donjons",
+      "ip": "mod.republiquedespatates.fr",
+      "port": 25565,
+      "mcVersion": "1.20.1",
+      "loader": "fabric",
+      "loaderLabel": "FABRIC",
+      "loaderVersion": "0.16.9",
+      "eventTitle": "",
+      "eventDate": "",
+      "bannerUrl": ""
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "tag": "ÉVÉNEMENT",
+      "tagColor": "amber",
+      "title": "Raid du Nether samedi",
+      "content": "Rendez-vous samedi à 20h sur le serveur Survie des Patates pour le grand raid du Nether avec toute l'équipe !",
+      "imageUrl": "",
+      "createdAt": "2026-12-12T10:30:00Z"
+    },
+    {
+      "id": "news-2",
+      "tag": "MAJ",
+      "tagColor": "emerald",
+      "title": "Nouveau Launcher République des Patates",
+      "content": "Tous nos serveurs sont désormais regroupés au même endroit avec connexion directe et mises à jour automatiques.",
+      "imageUrl": "",
+      "createdAt": "2026-12-12T08:00:00Z"
+    },
+    {
+      "id": "news-3",
+      "tag": "IMPORTANT",
+      "tagColor": "red",
+      "title": "Maintenance prévue dimanche matin",
+      "content": "Courte maintenance de 15 minutes dimanche à 10h pour sauvegarder la map et optimiser les plugins.",
+      "imageUrl": "",
+      "createdAt": "2026-12-11T18:00:00Z"
+    }
+  ]
+}
